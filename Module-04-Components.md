@@ -23,7 +23,6 @@
 * We learned about the lifecycle hooks and specifically saw how to use `OnInit` to validate inputs
 
 ### Using ng-content in our components
-* We created the [Fun With Components](https://github.com/kobi2294/Mataf/tree/master/Day%2002/fun-with-components) project. 
 * We have created an expander component that displays a header and a content, and allows to toggle the content visibility.
 * We used `<ng-content>` to inject the content into the template
 * We used `<ng-content select="selector">` syntax to inject specific parts of the content into our template
